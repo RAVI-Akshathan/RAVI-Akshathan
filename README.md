@@ -9,6 +9,8 @@
 <!--#A completer avec le bon lien#-->
 <h2>💻 Home lab projects:</h2>
 
+- <b>Modern Workplace Zero Trust LAB</b> (private repository)
+  - [Windows 11 deployment with Autopilot and Intune, endpoint security with Defender, and Conditional Access with Microsoft Entra ID](https://github.com/RAVI-Akshathan/home-lab-modern-workplace-and-zero-trust-infrastructure)
 - <b>Active Directory Domain Services and Endpoint Management Lab</b>
   - [A virtualized Windows Server environment to simulate a business Active Directory infrastructure](https://github.com)
 
